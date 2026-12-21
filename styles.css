@@ -196,6 +196,18 @@ video {
     color: #0c0c0c;
 }
 
+video {
+    -webkit-tap-highlight-color: transparent;
+}
+
+video:focus:not(:focus-visible) {
+    outline: none;
+}
+
+video:active {
+    opacity: 1;
+}
+
 /* FOOTER */
 
 footer {
